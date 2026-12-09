@@ -1,0 +1,2 @@
+/opt/lab/bin/backup.sh
+/opt/lab/scripts/rotate.sh

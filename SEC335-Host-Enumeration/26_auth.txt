@@ -1,0 +1,2 @@
+-rw-r----- 1 syslog adm 708791 Dec  9 06:49 /var/log/auth.log
+Sorry, user bthomas is not allowed to execute '/usr/bin/journalctl -u ssh -n 20 --no-pager' as root on ws-06.

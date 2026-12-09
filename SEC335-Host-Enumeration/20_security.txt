@@ -1,0 +1,15 @@
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name           Version          Architecture Description
++++-==============-================-============-======================================
+ii  apparmor       3.0.4-2ubuntu2.5 amd64        user-space parser utility for AppArmor
+● apparmor.service - Load AppArmor profiles
+     Loaded: loaded (/lib/systemd/system/apparmor.service; enabled; vendor preset: enabled)
+     Active: active (exited) since Sun 2026-10-04 21:52:23 UTC; 2 months 4 days ago
+       Docs: man:apparmor(7)
+             https://gitlab.com/apparmor/apparmor/wikis/home/
+   Main PID: 114 (code=exited, status=0/SUCCESS)
+        CPU: 3.752s
+
+Warning: some journal files were not opened due to insufficient permissions.

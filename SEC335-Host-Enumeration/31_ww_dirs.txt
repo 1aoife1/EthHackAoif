@@ -1,0 +1,11 @@
+/etc/update-motd.d
+/var/crash
+/var/tmp
+/var/lib/php/sessions
+/opt/lab/bin
+/tmp
+/tmp/.X11-unix
+/tmp/.Test-unix
+/tmp/.font-unix
+/tmp/.ICE-unix
+/tmp/.XIM-unix

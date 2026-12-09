@@ -1,0 +1,61 @@
+4755 -rwsr-xr-x root root /usr/bin/passwd
+2755 -rwxr-sr-x root shadow /usr/bin/chage
+4755 -rwsr-xr-x root root /usr/bin/su
+4755 -rwsr-xr-x root root /usr/bin/mount
+4755 -rwsr-xr-x root root /usr/bin/umount
+/usr/bin/newgrp
+/usr/bin/sudo
+/usr/bin/pkexec
+/usr/bin/umount
+/usr/bin/passwd
+/usr/bin/mount
+/usr/bin/fusermount3
+/usr/bin/su
+/usr/bin/gpasswd
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/libexec/polkit-agent-helper-1
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/openssh/ssh-keysign
+/snap/core22/3129/usr/bin/chfn
+/snap/core22/3129/usr/bin/chsh
+/snap/core22/3129/usr/bin/gpasswd
+/snap/core22/3129/usr/bin/mount
+/snap/core22/3129/usr/bin/newgrp
+/snap/core22/3129/usr/bin/passwd
+/snap/core22/3129/usr/bin/su
+/snap/core22/3129/usr/bin/sudo
+/snap/core22/3129/usr/bin/umount
+/snap/core22/3129/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/snap/core22/3129/usr/lib/openssh/ssh-keysign
+/snap/core22/3129/usr/libexec/polkit-agent-helper-1
+/snap/core22/3177/usr/bin/chfn
+/snap/core22/3177/usr/bin/chsh
+/snap/core22/3177/usr/bin/gpasswd
+/snap/core22/3177/usr/bin/mount
+/snap/core22/3177/usr/bin/newgrp
+/snap/core22/3177/usr/bin/passwd
+/snap/core22/3177/usr/bin/su
+/snap/core22/3177/usr/bin/sudo
+/snap/core22/3177/usr/bin/umount
+/snap/core22/3177/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/snap/core22/3177/usr/lib/openssh/ssh-keysign
+/snap/core22/3177/usr/libexec/polkit-agent-helper-1
+/opt/lab/bin/python3
+/usr/bin/expiry
+/usr/bin/crontab
+/usr/bin/chage
+/usr/bin/ssh-agent
+/usr/sbin/unix_chkpwd
+/usr/sbin/pam_extrausers_chkpwd
+/usr/lib/x86_64-linux-gnu/utempter/utempter
+/snap/core22/3129/usr/bin/chage
+/snap/core22/3129/usr/bin/expiry
+/snap/core22/3129/usr/bin/ssh-agent
+/snap/core22/3129/usr/sbin/pam_extrausers_chkpwd
+/snap/core22/3129/usr/sbin/unix_chkpwd
+/snap/core22/3177/usr/bin/chage
+/snap/core22/3177/usr/bin/expiry
+/snap/core22/3177/usr/bin/ssh-agent
+/snap/core22/3177/usr/sbin/pam_extrausers_chkpwd
+/snap/core22/3177/usr/sbin/unix_chkpwd

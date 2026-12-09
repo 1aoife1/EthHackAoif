@@ -1,0 +1,103 @@
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv  467G  341G  107G  77% /
+none                               492K  4.0K  488K   1% /dev
+tmpfs                              100K     0  100K   0% /dev/.lxd-mounts
+tmpfs                               31G   28K   31G   1% /dev/shm
+tmpfs                               13G  300K   13G   1% /run
+tmpfs                              5.0M     0  5.0M   0% /run/lock
+snapfuse                            45M   45M     0 100% /snap/snapd/28254
+tmpfs                              1.0M     0  1.0M   0% /dev/lxd
+snapfuse                            33M   33M     0 100% /snap/snapd/28332
+snapfuse                            75M   75M     0 100% /snap/core22/3129
+snapfuse                           117M  117M     0 100% /snap/lxd/41492
+snapfuse                            75M   75M     0 100% /snap/core22/3177
+snapfuse                           117M  117M     0 100% /snap/lxd/41628
+tmpfs                              6.1G  4.0K  6.1G   1% /run/user/1004
+NAME   MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
+loop0    7:0    0  61.3M  1 loop 
+loop1    7:1    0  32.5M  1 loop 
+loop2    7:2    0  60.1M  1 loop 
+loop3    7:3    0  60.7M  1 loop 
+loop4    7:4    0 133.8M  1 loop 
+loop5    7:5    0  44.7M  1 loop 
+loop6    7:6    0 122.2M  1 loop 
+loop7    7:7    0  60.6M  1 loop 
+loop8    7:8    0 133.1M  1 loop 
+loop10   7:10   0 133.2M  1 loop 
+loop11   7:11   0    74M  1 loop 
+loop12   7:12   0 134.2M  1 loop 
+loop13   7:13   0  60.7M  1 loop 
+loop14   7:14   0    74M  1 loop 
+sda      8:0    0 931.5G  0 disk 
+└─sda1   8:1    0 931.5G  0 part 
+sdb      8:16   0 476.9G  0 disk 
+├─sdb1   8:17   0     1M  0 part 
+├─sdb2   8:18   0     2G  0 part 
+└─sdb3   8:19   0 474.9G  0 part 
+nbd0    43:0    0     0B  0 disk 
+nbd1    43:16   0     0B  0 disk 
+nbd2    43:32   0     0B  0 disk 
+nbd3    43:48   0     0B  0 disk 
+nbd4    43:64   0     0B  0 disk 
+nbd5    43:80   0     0B  0 disk 
+nbd6    43:96   0     0B  0 disk 
+nbd7    43:112  0     0B  0 disk 
+nbd8    43:128  0     0B  0 disk 
+nbd9    43:144  0     0B  0 disk 
+nbd10   43:160  0     0B  0 disk 
+nbd11   43:176  0     0B  0 disk 
+nbd12   43:192  0     0B  0 disk 
+nbd13   43:208  0     0B  0 disk 
+nbd14   43:224  0     0B  0 disk 
+nbd15   43:240  0     0B  0 disk 
+TARGET                                        SOURCE                                                                                                    FSTYPE        OPTIONS
+/                                             /dev/mapper/ubuntu--vg-ubuntu--lv[/var/snap/lxd/common/lxd/storage-pools/default/containers/ws-06/rootfs] ext4          rw,relatime,idmapped
+├─/snap/lxd/41628                             snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/snap/lxd/41492                             snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/snap/core22/3129                           snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/run                                        tmpfs                                                                                                     tmpfs         rw,nosuid,nodev,size=12675540k,nr_inodes=819200,mode=755,uid=1000000,gid=1000000,inode64
+│ ├─/run/snapd/ns                             tmpfs[/snapd/ns]                                                                                          tmpfs         rw,nosuid,nodev,size=12675540k,nr_inodes=819200,mode=755,uid=1000000,gid=1000000,inode64
+│ │ └─/run/snapd/ns/lxd.mnt                   nsfs[mnt:[4026533794]]                                                                                    nsfs          rw
+│ ├─/run/user/1004                            tmpfs                                                                                                     tmpfs         rw,nosuid,nodev,relatime,size=6337768k,nr_inodes=1584442,mode=700,uid=1001004,gid=1001004,inode64
+│ ├─/run/lock                                 tmpfs                                                                                                     tmpfs         rw,nosuid,nodev,noexec,relatime,size=5120k,uid=1000000,gid=1000000,inode64
+│ └─/run/credentials/systemd-sysusers.service ramfs                                                                                                     ramfs         ro,nosuid,nodev,noexec,relatime,mode=700
+├─/dev                                        none                                                                                                      tmpfs         rw,relatime,size=492k,mode=755,uid=1000000,gid=1000000,inode64
+│ ├─/dev/lxd                                  tmpfs[/devlxd]                                                                                            tmpfs         rw,relatime,size=1024k,mode=711,inode64
+│ ├─/dev/shm                                  tmpfs                                                                                                     tmpfs         rw,nosuid,nodev,uid=1000000,gid=1000000,inode64
+│ ├─/dev/fuse                                 devtmpfs[/fuse]                                                                                           devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/net/tun                              devtmpfs[/net/tun]                                                                                        devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/zfs                                  devtmpfs[/zfs]                                                                                            devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/mqueue                               mqueue                                                                                                    mqueue        rw,nosuid,nodev,noexec,relatime
+│ ├─/dev/.lxd-mounts                          tmpfs[/ws-06]                                                                                             tmpfs         rw,relatime,size=100k,mode=711,inode64
+│ ├─/dev/full                                 devtmpfs[/full]                                                                                           devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/null                                 devtmpfs[/null]                                                                                           devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/random                               devtmpfs[/random]                                                                                         devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/tty                                  devtmpfs[/tty]                                                                                            devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/urandom                              devtmpfs[/urandom]                                                                                        devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/zero                                 devtmpfs[/zero]                                                                                           devtmpfs      rw,nosuid,size=26771632k,nr_inodes=6692908,mode=755,inode64
+│ ├─/dev/pts                                  devpts                                                                                                    devpts        rw,nosuid,noexec,relatime,gid=1000005,mode=620,ptmxmode=666,max=1024
+│ ├─/dev/ptmx                                 devpts[/ptmx]                                                                                             devpts        rw,nosuid,noexec,relatime,gid=1000005,mode=620,ptmxmode=666,max=1024
+│ └─/dev/console                              devpts[/0]                                                                                                devpts        rw,nosuid,noexec,relatime,gid=1000005,mode=620,ptmxmode=666,max=1024
+├─/proc                                       proc                                                                                                      proc          rw,nosuid,nodev,noexec,relatime
+│ ├─/proc/cpuinfo                             lxcfs[/proc/cpuinfo]                                                                                      fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/diskstats                           lxcfs[/proc/diskstats]                                                                                    fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/loadavg                             lxcfs[/proc/loadavg]                                                                                      fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/meminfo                             lxcfs[/proc/meminfo]                                                                                      fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/slabinfo                            lxcfs[/proc/slabinfo]                                                                                     fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/stat                                lxcfs[/proc/stat]                                                                                         fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/swaps                               lxcfs[/proc/swaps]                                                                                        fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ ├─/proc/uptime                              lxcfs[/proc/uptime]                                                                                       fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+│ └─/proc/sys/kernel/random/boot_id           none[/.lxc-boot-id]                                                                                       tmpfs         ro,nosuid,nodev,noexec,relatime,size=492k,mode=755,uid=1000000,gid=1000000,inode64
+├─/sys                                        sysfs                                                                                                     sysfs         rw,relatime
+│ ├─/sys/fs/fuse/connections                  fusectl                                                                                                   fusectl       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/pstore                            none                                                                                                      pstore        rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/config                        configfs                                                                                                  configfs      rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/debug                         debugfs                                                                                                   debugfs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/security                      securityfs                                                                                                securityfs    rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/tracing                       tracefs                                                                                                   tracefs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/cgroup                            none                                                                                                      cgroup2       rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+│ └─/sys/devices/system/cpu                   lxcfs[/sys/devices/system/cpu]                                                                            fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/var/snap/lxd/common/var/lib/lxcfs          lxcfs                                                                                                     fuse.lxcfs    rw,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/snap/core22/3177                           snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other
+├─/snap/snapd/28332                           snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other
+└─/snap/snapd/28254                           snapfuse                                                                                                  fuse.snapfuse ro,nodev,relatime,user_id=0,group_id=0,allow_other

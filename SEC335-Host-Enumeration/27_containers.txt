@@ -1,0 +1,8 @@
+lxc
+Name  Version         Rev    Tracking      Publisher    Notes
+lxd   5.0.13-a711a2a  41628  5.0/stable/…  canonical**  -
+Service          Startup  Current   Notes
+lxd.activate     enabled  inactive  -
+lxd.daemon       enabled  inactive  socket-activated
+lxd.user-daemon  enabled  inactive  socket-activated
+srw-rw---- 1 root lxd 0 Dec  5 16:14 /var/snap/lxd/common/lxd/unix.socket

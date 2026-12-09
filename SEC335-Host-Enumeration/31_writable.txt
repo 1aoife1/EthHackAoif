@@ -1,0 +1,10 @@
+drwxrwxrwt 12 root    root    4096 Dec  9 04:39 /tmp
+drwx------  2 bthomas bthomas 4096 Dec  9 03:14 /tmp/enumeration
+drwxrwxrwt  5 root    root    4096 Dec  9 04:39 /var/tmp
+drwxr-xr-x 95 root root    4096 Dec  9 02:32 /etc
+drwxr-xr-x  4 root root    4096 Oct 26 02:15 /opt
+drwxrwxrwt 12 root root    4096 Dec  9 04:46 /tmp
+drwxr-xr-x  2 root root   36864 Dec  9 02:32 /usr/bin
+drwxr-xr-x  2 root root   16384 Dec  4 06:04 /usr/sbin
+drwxrwxr-x 11 root syslog  4096 Dec  6 00:00 /var/log
+drwxrwxrwt  5 root root    4096 Dec  9 04:46 /var/tmp

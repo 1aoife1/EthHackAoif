@@ -1,0 +1,33 @@
+total 0
+lrwx------ 1 bthomas bthomas 64 Dec  9 06:49 0 -> /dev/pts/1
+lrwx------ 1 bthomas bthomas 64 Dec  9 06:49 1 -> /dev/pts/1
+lrwx------ 1 bthomas bthomas 64 Dec  9 06:49 2 -> /dev/pts/1
+lr-x------ 1 bthomas bthomas 64 Dec  9 06:49 255 -> /home/bthomas/enumeration.sh
+/usr/bin/lsof
+COMMAND       PID    USER   FD   TYPE DEVICE SIZE/OFF    NODE NAME
+enumerati 1057544 bthomas  cwd    DIR  252,0     4096 5507199 /tmp/enumeration
+enumerati 1057544 bthomas  rtd    DIR  252,0     4096 4098719 /
+enumerati 1057544 bthomas  txt    REG  252,0  1396520 4981884 /usr/bin/bash
+enumerati 1057544 bthomas  mem    REG  252,0  3048928 4982075 /usr/lib/locale/locale-archive
+enumerati 1057544 bthomas  mem    REG  252,0   353616 5001262 /usr/lib/locale/C.utf8/LC_CTYPE
+enumerati 1057544 bthomas  mem    REG  252,0       50 5006171 /usr/lib/locale/C.utf8/LC_NUMERIC
+enumerati 1057544 bthomas  mem    REG  252,0     3360 5006174 /usr/lib/locale/C.utf8/LC_TIME
+enumerati 1057544 bthomas  mem    REG  252,0     1406 5001261 /usr/lib/locale/C.utf8/LC_COLLATE
+enumerati 1057544 bthomas  mem    REG  252,0      270 5006169 /usr/lib/locale/C.utf8/LC_MONETARY
+enumerati 1057544 bthomas  mem    REG  252,0       48 5003424 /usr/lib/locale/C.utf8/LC_MESSAGES/SYS_LC_MESSAGES
+enumerati 1057544 bthomas  mem    REG  252,0    27002 5013620 /usr/lib/x86_64-linux-gnu/gconv/gconv-modules.cache
+enumerati 1057544 bthomas  mem    REG  252,0  2220400 4992915 /usr/lib/x86_64-linux-gnu/libc.so.6
+enumerati 1057544 bthomas  mem    REG  252,0   200136 4993496 /usr/lib/x86_64-linux-gnu/libtinfo.so.6.3
+enumerati 1057544 bthomas  mem    REG  252,0       34 5006172 /usr/lib/locale/C.utf8/LC_PAPER
+enumerati 1057544 bthomas  mem    REG  252,0       62 5006170 /usr/lib/locale/C.utf8/LC_NAME
+enumerati 1057544 bthomas  mem    REG  252,0      127 5000540 /usr/lib/locale/C.utf8/LC_ADDRESS
+enumerati 1057544 bthomas  mem    REG  252,0       47 5006173 /usr/lib/locale/C.utf8/LC_TELEPHONE
+enumerati 1057544 bthomas  mem    REG  252,0       23 5003371 /usr/lib/locale/C.utf8/LC_MEASUREMENT
+enumerati 1057544 bthomas  mem    REG  252,0   240936 4992878 /usr/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2
+enumerati 1057544 bthomas  mem    REG  252,0      258 5003339 /usr/lib/locale/C.utf8/LC_IDENTIFICATION
+enumerati 1057544 bthomas    0u   CHR  136,1      0t0       4 /dev/pts/1
+enumerati 1057544 bthomas    1u   CHR  136,1      0t0       4 /dev/pts/1
+enumerati 1057544 bthomas    2u   CHR  136,1      0t0       4 /dev/pts/1
+enumerati 1057544 bthomas  255r   REG  252,0     3292 8796436 /home/bthomas/enumeration.sh
+COMMAND       PID    USER  FD   TYPE DEVICE SIZE/OFF NLINK    NODE NAME
+dbus-daem 1038305 bthomas txt    REG  252,0   232776     0 4981988 /usr/bin/dbus-daemon (deleted)

@@ -1,0 +1,54 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.0 167400 12744 ?        Ss   Oct04   2:16 /lib/systemd/systemd --system --deserialize 25
+root         373  0.0  0.0   7296  2164 ?        Ss   Oct04   0:35 /usr/sbin/cron -f -P
+message+     375  0.0  0.0   8924  3840 ?        Ss   Oct04   0:12 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root         380  0.0  0.0  33100 12644 ?        Ss   Oct04   0:02 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root         390  0.0  0.0  15556  5080 ?        Ss   Oct04   0:12 /lib/systemd/systemd-logind
+root         408  0.0  0.0   6228   932 pts/0    Ss+  Oct04   0:00 /sbin/agetty -o -p -- \u --noclear --keep-baud console 115200,38400,9600 linux
+root         419  0.0  0.0 110180  6288 ?        Ssl  Oct04   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         466  0.0  0.0 235648  6728 ?        Ssl  Oct04   0:00 /usr/libexec/polkitd --no-debug
+root        1508  0.0  0.0 296160  8028 ?        Ssl  Oct04   0:41 /usr/libexec/packagekitd
+root       15607  0.0  0.0 821748 14452 ?        Ssl  Oct05   0:16 snapfuse /var/lib/snapd/snaps/snapd_28254.snap /snap/snapd/28254 -o ro,nodev,allow_other,suid
+systemd+  113829  0.0  0.0  16280  6488 ?        Ss   Oct15   0:13 /lib/systemd/systemd-networkd
+systemd+  113835  0.0  0.0  25832 10540 ?        Ss   Oct15   2:02 /lib/systemd/systemd-resolved
+root      113837  0.0  0.2 224072 147788 ?       Ss   Oct15  15:44 /lib/systemd/systemd-journald
+root      114722  0.0  0.0  15452  5852 ?        Ss   Oct15   0:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups
+root      115185  0.0  0.0  11108  5068 ?        Ss   Oct15   0:08 /lib/systemd/systemd-udevd
+root      258423  4.7  0.0 100624 15024 ?        Ssl  Oct26 359:11 /opt/easytier/easytier-core -i 192.168.77.50 --network-name ws-06 --network-secret c434ec9290f6ae4fdfd82938b5aede9e -p tcp://108.181.196.156:20060
+root      434247  0.0  0.0 751112 13832 ?        Ssl  Nov08   0:14 snapfuse /var/lib/snapd/snaps/snapd_28332.snap /snap/snapd/28332 -o ro,nodev,allow_other,suid
+root      434281  0.0  0.0 2299232 27300 ?       Ssl  Nov08   3:21 /snap/snapd/current/usr/lib/snapd/snapd
+root      782927  0.0  0.0 219836 24588 ?        Ss   Nov27   0:52 /usr/sbin/apache2 -k start
+www-data  782993  0.0  0.0   3752  1404 ?        Ss   Nov27   0:38 /usr/bin/htcacheclean -d 120 -p /var/cache/apache2/mod_cache_disk -l 300M -n
+root      803097  0.0  0.0 526820  7876 ?        Ssl  Nov28   0:01 snapfuse /var/lib/snapd/snaps/core22_3129.snap /snap/core22/3129 -o ro,nodev,allow_other,suid
+root      831165  0.0  0.0 302660  1864 ?        Ssl  Nov29   0:00 snapfuse /var/lib/snapd/snaps/lxd_41492.snap /snap/lxd/41492 -o ro,nodev,allow_other,suid
+syslog    938287  0.0  0.0 152780  5760 ?        Ssl  Dec04   0:40 /usr/sbin/rsyslogd -n -iNONE
+root      957459  0.0  0.0 452056 10168 ?        Ssl  Dec05   0:01 snapfuse /var/lib/snapd/snaps/core22_3177.snap /snap/core22/3177 -o ro,nodev,allow_other,suid
+root      967616  0.0  0.0 302528 11348 ?        Ssl  Dec05   0:03 snapfuse /var/lib/snapd/snaps/lxd_41628.snap /snap/lxd/41628 -o ro,nodev,allow_other,suid
+www-data 1033030  0.0  0.0 220168 12632 ?        S    00:00   0:00 /usr/sbin/apache2 -k start
+www-data 1033031  0.0  0.0 220168 12632 ?        S    00:00   0:00 /usr/sbin/apache2 -k start
+www-data 1033032  0.0  0.0 220168 12632 ?        S    00:00   0:00 /usr/sbin/apache2 -k start
+www-data 1033033  0.0  0.0 220168 12632 ?        S    00:00   0:00 /usr/sbin/apache2 -k start
+www-data 1033034  0.0  0.0 220168 12632 ?        S    00:00   0:00 /usr/sbin/apache2 -k start
+root     1036184  0.0  0.0  17200 10980 ?        Ss   02:33   0:00 sshd: bthomas [priv]
+bthomas  1036193  0.0  0.0  17096  9644 ?        Ss   02:34   0:00 /lib/systemd/systemd --user
+bthomas  1036194  0.0  0.0 170312  6048 ?        S    02:34   0:00 (sd-pam)
+bthomas  1036256  0.0  0.0  17336  8036 ?        S    02:34   0:00 sshd: bthomas@pts/1
+bthomas  1036257  0.0  0.0   9160  5140 pts/1    Ss   02:34   0:00 -bash
+bthomas  1038305  0.0  0.0   8324  4660 ?        Ss   04:39   0:00 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+root     1038749  0.0  0.0  11064  5288 pts/1    S    05:02   0:00 su - tcarpenter
+tcarpen+ 1038750  0.0  0.0   9104  5180 pts/1    S    05:02   0:00 -bash
+root     1039257  0.0  0.0  11060  5276 pts/1    S    05:34   0:00 su - bthomas
+bthomas  1039258  0.0  0.0   9104  5148 pts/1    S    05:34   0:00 -bash
+root     1039680  0.0  0.0  11060  5280 pts/1    S    06:05   0:00 su - tcarpenter
+tcarpen+ 1039695  0.0  0.0   9104  5132 pts/1    S    06:05   0:00 -bash
+root     1039714  0.0  0.0  11060  5276 pts/1    S    06:05   0:00 su - bthomas
+bthomas  1039715  0.0  0.0   9104  5320 pts/1    S    06:05   0:00 -bash
+postgres 1040146  0.0  0.0 218888 29132 ?        Ss   06:10   0:00 /usr/lib/postgresql/14/bin/postgres -D /var/lib/postgresql/14/main -c config_file=/etc/postgresql/14/main/postgresql.conf
+postgres 1040148  0.0  0.0 219000  9788 ?        Ss   06:10   0:00 postgres: 14/main: checkpointer 
+postgres 1040149  0.0  0.0 218888  8680 ?        Ss   06:10   0:00 postgres: 14/main: background writer 
+postgres 1040150  0.0  0.0 218888 11792 ?        Ss   06:10   0:00 postgres: 14/main: walwriter 
+postgres 1040151  0.0  0.0 219456 10352 ?        Ss   06:10   0:00 postgres: 14/main: autovacuum launcher 
+postgres 1040152  0.0  0.0  73624  7348 ?        Ss   06:10   0:00 postgres: 14/main: stats collector 
+postgres 1040153  0.0  0.0 219316  9416 ?        Ss   06:10   0:00 postgres: 14/main: logical replication launcher 
+bthomas  1057544  0.0  0.0   7904  3836 pts/1    S+   06:49   0:00 /bin/bash /home/bthomas/enumeration.sh
+bthomas  1057548  0.0  0.0  10480  3400 pts/1    R+   06:49   0:00 ps aux

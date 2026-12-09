@@ -1,0 +1,12 @@
+ws-06
+ws-06
+ Static hostname: ws-06
+       Icon name: computer-container
+         Chassis: container
+      Machine ID: 1f3fa472fbe14d20a68764b944bd0bfc
+         Boot ID: d1e3a0e1399a441cb1a384a0e613dbc6
+  Virtualization: lxc
+Operating System: Ubuntu 22.04.5 LTS
+          Kernel: Linux 7.0.0-30-generic
+    Architecture: x86-64
+(none)

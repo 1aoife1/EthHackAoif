@@ -1,0 +1,11 @@
+bthomas  pts/1        2026-12-09 02:34 (192.168.4.30)
+bthomas  pts/1        192.168.4.30     Wed Dec  9 02:34   still logged in
+tcarpent pts/1        192.168.4.30     Wed Dec  9 02:24 - 02:32  (00:08)
+tcarpent pts/3        192.168.4.30     Tue Dec  1 17:44 - 21:52 (2+04:07)
+tcarpent pts/3        192.168.4.30     Tue Dec  1 17:40 - 17:40  (00:00)
+tcarpent pts/2        192.168.4.30     Tue Dec  1 15:16 - 22:04 (2+06:47)
+tcarpent pts/1        192.168.4.30     Wed Nov 11 02:20 - 22:04 (22+19:44)
+reboot   system boot  7.0.0-30-generic Sun Oct  4 21:52   still running
+reboot   system boot  7.0.0-30-generic Sun Oct  4 21:52   still running
+
+wtmp begins Sun Oct  4 21:52:18 2026

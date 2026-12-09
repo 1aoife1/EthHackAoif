@@ -1,0 +1,17 @@
+/usr/bin/expiry
+/usr/bin/crontab
+/usr/bin/chage
+/usr/bin/ssh-agent
+/usr/sbin/unix_chkpwd
+/usr/sbin/pam_extrausers_chkpwd
+/usr/lib/x86_64-linux-gnu/utempter/utempter
+/snap/core22/3129/usr/bin/chage
+/snap/core22/3129/usr/bin/expiry
+/snap/core22/3129/usr/bin/ssh-agent
+/snap/core22/3129/usr/sbin/pam_extrausers_chkpwd
+/snap/core22/3129/usr/sbin/unix_chkpwd
+/snap/core22/3177/usr/bin/chage
+/snap/core22/3177/usr/bin/expiry
+/snap/core22/3177/usr/bin/ssh-agent
+/snap/core22/3177/usr/sbin/pam_extrausers_chkpwd
+/snap/core22/3177/usr/sbin/unix_chkpwd

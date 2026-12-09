@@ -1,0 +1,1 @@
+srw-rw---- 1 root lxd 0 Dec  5 16:14 /var/snap/lxd/common/lxd/unix.socket

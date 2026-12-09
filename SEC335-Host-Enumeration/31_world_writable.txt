@@ -1,0 +1,21 @@
+drwxr-xr-x 95 root    root     4096 Dec  9 06:13 /etc
+drwxr-xr-x  4 root    root     4096 Oct 26 02:15 /opt
+drwxrwxrwt 13 root    root     4096 Dec  9 06:50 /tmp
+drwx------  2 bthomas bthomas  4096 Dec  9 06:50 /tmp/enumeration
+drwxr-xr-x  2 root    root    36864 Dec  9 06:13 /usr/bin
+drwxr-xr-x  2 root    root    20480 Dec  9 06:13 /usr/sbin
+drwxrwxr-x 11 root    syslog   4096 Dec  6 00:00 /var/log
+drwxrwxrwt  6 root    root     4096 Dec  9 06:50 /var/tmp
+/etc/update-motd.d
+/var/crash
+/var/tmp
+/var/lib/php/sessions
+/opt/lab/bin
+/tmp
+/tmp/.X11-unix
+/tmp/.Test-unix
+/tmp/.font-unix
+/tmp/.ICE-unix
+/tmp/.XIM-unix
+/opt/lab/bin/backup.sh
+/opt/lab/scripts/rotate.sh

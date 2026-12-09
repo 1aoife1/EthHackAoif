@@ -1,0 +1,69 @@
+NEXT                        LEFT               LAST                        PASSED     UNIT                           ACTIVATES
+Wed 2026-12-09 07:09:00 UTC 19min left         Wed 2026-12-09 06:39:03 UTC 10min ago  phpsessionclean.timer          phpsessionclean.service
+Wed 2026-12-09 14:32:18 UTC 7h left            Wed 2026-12-09 06:10:39 UTC 39min ago  motd-news.timer                motd-news.service
+Wed 2026-12-09 22:17:16 UTC 15h left           Tue 2026-12-08 22:17:16 UTC 8h ago     update-notifier-download.timer update-notifier-download.service
+Wed 2026-12-09 22:27:41 UTC 15h left           Tue 2026-12-08 22:27:41 UTC 8h ago     systemd-tmpfiles-clean.timer   systemd-tmpfiles-clean.service
+Thu 2026-12-10 00:00:00 UTC 17h left           Wed 2026-12-09 00:00:29 UTC 6h ago     dpkg-db-backup.timer           dpkg-db-backup.service
+Thu 2026-12-10 00:00:00 UTC 17h left           Wed 2026-12-09 00:00:29 UTC 6h ago     logrotate.timer                logrotate.service
+Thu 2026-12-10 02:59:04 UTC 20h left           Wed 2026-12-09 06:17:01 UTC 32min ago  apt-daily.timer                apt-daily.service
+Thu 2026-12-10 03:21:25 UTC 20h left           Wed 2026-12-09 06:11:42 UTC 38min ago  man-db.timer                   man-db.service
+Thu 2026-12-10 06:13:11 UTC 23h left           Wed 2026-12-09 06:10:11 UTC 39min ago  apt-daily-upgrade.timer        apt-daily-upgrade.service
+Sun 2026-12-13 03:10:35 UTC 3 days left        Sun 2026-12-06 03:11:01 UTC 3 days ago e2scrub_all.timer              e2scrub_all.service
+Sat 2026-12-19 03:47:01 UTC 1 week 2 days left Wed 2026-12-09 06:10:39 UTC 39min ago  update-notifier-motd.timer     update-notifier-motd.service
+n/a                         n/a                n/a                         n/a        apport-autoreport.timer        apport-autoreport.service
+n/a                         n/a                n/a                         n/a        fstrim.timer                   fstrim.service
+n/a                         n/a                n/a                         n/a        snapd.snap-repair.timer        snapd.snap-repair.service
+n/a                         n/a                n/a                         n/a        ua-timer.timer                 ua-timer.service
+
+15 timers listed.
+# /etc/crontab: system-wide crontab
+# Unlike any other crontab you don't have to run the `crontab'
+# command to install the new version when you edit this file
+# and files in /etc/cron.d. These files also have username fields,
+# that none of the other crontabs do.
+
+SHELL=/bin/sh
+# You can also override PATH, but by default, newer versions inherit it from the environment
+#PATH=/usr/local/sbin:/usr/local/bin:/sbin:/bin:/usr/sbin:/usr/bin
+
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name command to be executed
+17 *	* * *	root    cd / && run-parts --report /etc/cron.hourly
+25 6	* * *	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.daily )
+47 6	* * 7	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.weekly )
+52 6	1 * *	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.monthly )
+#
+/etc/cron.d:
+total 24
+-rw-r--r-- 1 root root 201 Jan  8  2022 e2scrub_all
+-rw-r--r-- 1 root root  36 Oct  5 11:59 lab-agent
+-rw-r--r-- 1 root root  40 Oct  5 11:59 lab-backup
+-rw-r--r-- 1 root root  44 Oct  5 11:59 lab-rotate
+-rw-r--r-- 1 root root 712 Jan 28  2022 php
+-rw-r--r-- 1 root root 396 Feb  2  2021 sysstat
+
+/etc/cron.daily:
+total 28
+-rwxr-xr-x 1 root root  539 Mar 18  2024 apache2
+-rwxr-xr-x 1 root root  376 Jul 24  2023 apport
+-rwxr-xr-x 1 root root 1478 Apr  8  2022 apt-compat
+-rwxr-xr-x 1 root root  123 Dec  5  2021 dpkg
+-rwxr-xr-x 1 root root  377 Jan 24  2022 logrotate
+-rwxr-xr-x 1 root root 1330 Mar 17  2022 man-db
+-rwxr-xr-x 1 root root  518 Feb  2  2021 sysstat
+
+/etc/cron.hourly:
+total 0
+
+/etc/cron.monthly:
+total 0
+
+/etc/cron.weekly:
+total 4
+-rwxr-xr-x 1 root root 1020 Mar 17  2022 man-db
