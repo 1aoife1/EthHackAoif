@@ -1,5 +1,4 @@
 #!/bin/bash
-# SEC-335 – one command per line, each to its own file
 
 mkdir -p /tmp/enumeration
 chmod 700 /tmp/enumeration
